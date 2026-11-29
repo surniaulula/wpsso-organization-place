@@ -305,7 +305,7 @@ if ( ! class_exists( 'WpssoOpmOrg' ) ) {
 				$form->get_th_html( _x( 'Offer Catalogs', 'option label', 'wpsso-organization-place' ),
 					$css_class = 'medium', $css_id = 'meta-org_offer_catalogs' ) .
 				'<td>' . $form->get_mixed_multi( array(
-					'org_offer_catalog' => array(
+					'org_offer_catalog' => array(	// Index key for linked multi options.
 						'input_label' => _x( 'Offer Catalog Name', 'option label', 'wpsso-organization-place' ),
 						'input_type'  => 'text',
 						'input_class' => 'wide offer_catalog_name',
