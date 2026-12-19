@@ -180,6 +180,21 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
+**Version 6.2.0-dev.1 (TBD)**
+
+* **New Features**
+	* None.
+* **Improvements**
+	* None.
+* **Bugfixes**
+	* None.
+* **Developer Notes**
+	* None.
+* **Requires At Least**
+	* PHP v7.4.33.
+	* WordPress v6.0.
+	* WPSSO Core v22.9.0-dev.1.
+
 **Version 6.1.0 (2026/06/15)**
 
 * **New Features**
@@ -198,120 +213,13 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 	* WordPress v6.0.
 	* WPSSO Core v22.4.0.
 
-**Version 6.0.0 (2026/06/11)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* Added a new "Service Area Information" section in the SSO Contacts and SSO Organizations editing pages:
-		* Service Latitude
-		* Service Longitude
-		* Service Radius
-		* Service Areas
-	* Added a new "Contact Same-As URLs" option in the SSO Contacts editing page.
-	* Added a new "Place Same-As URLs" option in the SSO Places editing page.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Added a new `WpssoOpmPlaceFiltersEdit->filter_form_cache_admin_area_names()` method.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v6.0.
-	* WPSSO Core v22.3.0.
-
-**Version 5.2.0 (2026/05/26)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* Added information about open/close hours under the "Opening Hours Information" section.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* None.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v6.0.
-	* WPSSO Core v22.1.3.
-
-**Version 5.1.0 (2025/06/22)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Refactored the `WpssoOpmOrg::add_mb_org_rows()` method to optimize select arrays.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v6.0.
-	* WPSSO Core v21.0.0.
-
-**Version 5.0.0 (2025/06/18)**
-
-* **New Features**
-	* Added a new "SSO Contacts" menu item to manage Schema Contact Points:
-		* Contact Name
-		* Contact Alt. Name	
-		* Contact Description
-		* Contact Schema Type
-		* Contact Telephone
-		* Contact Fax
-		* Contact Email
-		* Postal Address:
-			* Street Address
-			* P.O. Box Number
-			* City / Locality
-			* State / Province
-			* Zip / Postal Code
-			* Country
-		* Opening Hours:
-			* Open Days / Hours
-			* Seasonal Dates
-	* Added new options in the SSO Orgs &gt; Edit Organization page:
-		* Organization Contact Points
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Added new constants:
-		* WPSSOOPM_CONTACT_ARCHIVE_SLUG
-		* WPSSOOPM_CONTACT_CATEGORY_TAXONOMY
-		* WPSSOOPM_CONTACT_MENU_ORDER
-		* WPSSOOPM_CONTACT_POST_TYPE
-	* Added a new `WpssoOpmContact` class.
-	* Added a new `WpssoOpmContactFiltersEdit` class.
-	* Added a new `WpssoOpmContactFiltersOptions` class.
-	* Added a new `WpssoOpmRegister::register_contact_post_type()` method.
-	* Added a new `WpssoOpmRegister::register_contact_category_taxonomy()` method.
-	* Refactored the `WpssoOpmIntegAdminPost->add_meta_boxes()` method.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v21.0.0.
-
 == Upgrade Notice ==
+
+= 6.2.0-dev.1 =
+
+(TBD) None.
 
 = 6.1.0 =
 
 (2026/06/15) Added Schema Places to the "Service Areas" option (excluding Places that are also Organization sub-types).
-
-= 6.0.0 =
-
-(2026/06/11) Added a new options the SSO Contacts, Organizations, and Places editing pages.
-
-= 5.2.0 =
-
-(2026/05/26) Added information about open/close hours under the "Opening Hours Information" section.
-
-= 5.1.0 =
-
-(2025/06/22) Refactored the `WpssoOpmOrg::add_mb_org_rows()` method to optimize select arrays.
-
-= 5.0.0 =
-
-(2025/06/18) Added a new "SSO Contacts" menu item to manage Schema Contact Points.
 
