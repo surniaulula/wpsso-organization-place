@@ -30,7 +30,7 @@ if ( ! class_exists( 'WpssoOpmContact' ) ) {
 		 */
 		public static function get_names( $schema_type = '' ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -85,7 +85,7 @@ if ( ! class_exists( 'WpssoOpmContact' ) ) {
 		 */
 		public static function get_id( $contact_id, $mod = false, $opt_key = false ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -165,7 +165,7 @@ if ( ! class_exists( 'WpssoOpmContact' ) ) {
 		 */
 		public static function check_image_sizes( $md_opts ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 

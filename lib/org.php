@@ -34,7 +34,7 @@ if ( ! class_exists( 'WpssoOpmOrg' ) ) {
 		 */
 		public static function get_names( $schema_type = '', $strict = false ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -109,7 +109,7 @@ if ( ! class_exists( 'WpssoOpmOrg' ) ) {
 		 */
 		public static function get_id( $org_id, $mixed = 'current', $opt_key = false, $post_id_prefix = 'org' ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -215,7 +215,7 @@ if ( ! class_exists( 'WpssoOpmOrg' ) ) {
 		 */
 		public static function add_mb_org_rows( &$table_rows, $form, $head_info, $mod, $args = array() ) {	// Pass by reference is OK.
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -409,7 +409,7 @@ if ( ! class_exists( 'WpssoOpmOrg' ) ) {
 		 */
 		public static function check_image_sizes( $md_opts, $name_key = 'org_name' ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 

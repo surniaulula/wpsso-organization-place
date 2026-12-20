@@ -31,7 +31,7 @@ if ( ! class_exists( 'WpssoOpmPlace' ) ) {
 		 */
 		public static function get_names( $schema_type = '', $strict = false ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -99,7 +99,7 @@ if ( ! class_exists( 'WpssoOpmPlace' ) ) {
 		 */
 		public static function get_id( $place_id, $mod = false, $opt_key = false, $post_id_prefix = 'place' ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -241,7 +241,7 @@ if ( ! class_exists( 'WpssoOpmPlace' ) ) {
 		 */
 		public static function get_address( array $place_opts ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -285,7 +285,7 @@ if ( ! class_exists( 'WpssoOpmPlace' ) ) {
 
 		public static function has_md_place( array $mod ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -328,7 +328,7 @@ if ( ! class_exists( 'WpssoOpmPlace' ) ) {
 		 */
 		public static function check_image_sizes( $md_opts ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
