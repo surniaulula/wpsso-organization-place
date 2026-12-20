@@ -180,6 +180,21 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
+**Version 6.3.0-dev.1 (TBD)**
+
+* **New Features**
+	* None.
+* **Improvements**
+	* None.
+* **Bugfixes**
+	* None.
+* **Developer Notes**
+	* None.
+* **Requires At Least**
+	* PHP v7.4.33.
+	* WordPress v6.0.
+	* WPSSO Core v22.9.0.
+
 **Version 6.2.0 (2026/12/20)**
 
 * **New Features**
@@ -214,6 +229,10 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 	* WPSSO Core v22.4.0.
 
 == Upgrade Notice ==
+
+= 6.3.0-dev.1 =
+
+(TBD) None.
 
 = 6.2.0 =
 
